@@ -6,5 +6,5 @@ KAPhy started as a physics engine (hence the name, KA Physics). However, it's gr
 Well, KAPhy is designed to reimagine how games are developed on KA. No longer will all the best games on KA need to be in PJS! KAPhy, if not better than the KAPJS environment yet, will soon become equally or more powerful!
 Make sure to hit that watch button if you want to stay updated!
 # How can I help?
-Well, first of all, you can join my [discord server](https://discord.gg/VjVw6ru)
-We can sort out the specifics here, but feel free to make pull requests! I'll review them and see if they should be added.
+Well, first of all, you can join my [discord server](https://discord.gg/VjVw6ru).
+We can sort out the specifics here, but feel free to make pull requests in the meantime! I'll review them and see if they should be added.
