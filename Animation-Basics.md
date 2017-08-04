@@ -11,6 +11,6 @@ var animationExample = new Animation({
 });
 ```
 ## Using an Animation
-An animation's current value can be gotten at any time with `animationExample.getValue()`. This is where the animation currently is. At the time it's created, the animation's value will be `start`, and, at the end (or after it) the animation's value will be `final`. The values in between depends on the transition, but will always be between 0 and 1.
+An animation's current value can be gotten at any time with `animationExample.getValue()`. This is where the animation currently is. At the time it's created, the animation's value will be `start`, and, at the end (or after it) the animation's value will be `final`. The values in between depend on the transition, but they will always be between 0 and 1.
 ## Transitions
 Valid transitions are: linear, easeInSine, easeOutSine, easeInOutSine, easeInQuad, easeOutQuad, easeInOutQuad, easeInCubic, easeOutCubic, easeInOutCubic, easeInQuart, easeOutQuart, easeInOutQuart, easeInQuint, easeOutQuint, easeInOutQuint. Any other values will default to linear.
