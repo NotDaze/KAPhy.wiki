@@ -10,13 +10,14 @@ Well, first of all, you can join my [discord server](https://discord.gg/VjVw6ru)
 We can sort out the specifics here, but feel free to make pull requests in the meantime! I'll review them and see if they should be added.
 ## How do I add KAPhy to my webpage?
 1. Add `<script type="text/javascript" src="https://rawgit.com/TemporalFuzz/KAPhy/master/main/init.js"></script>` to the <head> of your webpage.
-2. In a <script> tag, you can call `load(fn)`. `fn` is a function that will be called when KAPhy is done loading. It's advised only to have one of these functions in your JS, and there's no reason to have more.
-3. Within `fn`, add this code: 
+2. Add `<canvas id="CANVAS_ID_HERE" style="margin:auto;background-color:#FFF;display:block">You don't have canvas support! Try switching to a different browser.</canvas>` to the <body>. This defines the canvas element with the right styling and content.
+3. In a <script> tag, you can call `load(fn)`. `fn` is a function that will be called when KAPhy is done loading. It's advised only to have one of these functions in your JS, and there's no reason to have more.
+4. Within `fn`, add this code: 
 ```javascript
 var canvasEl = document.getElementById("CANVAS_ID_HERE");
 Canvas.configure(canvasEl);
 Canvas.resize(400, 400);
 ```
-This code tells KAPhy which <canvas> element to use (in case there are multiple). `Canvas.resize()` then resizes the canvas.
+This code tells KAPhy which <canvas> element to use (in case there are multiple). `Canvas.resize(xDimension, yDimension)` then resizes the canvas.
 
 Within `fn`, everything in KAPhy will be defined, and you can use all of KAPhy's functionality.
