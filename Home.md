@@ -18,4 +18,5 @@ Canvas.configure(canvasEl);
 Canvas.resize(400, 400);
 ```
 This code tells KAPhy which <canvas> element to use (in case there are multiple). `Canvas.resize()` then resizes the canvas.
-4. Within `fn`, everything in KAPhy will be defined. You can use all of KAPhy's functionality!
+
+Within `fn`, everything in KAPhy will be defined, and you can use all of KAPhy's functionality.
