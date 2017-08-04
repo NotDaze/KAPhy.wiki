@@ -14,3 +14,5 @@ var animationExample = new Animation({
 An animation's current value can be gotten at any time with `animationExample.getValue()`. This is where the animation currently is. At the time it's created, the animation's value will be `start`, and, at the end (or after it) the animation's value will be `final`. The values in between depend on the transition, but they will always be between 0 and 1.
 ## Transitions
 Valid transitions are: linear, easeInSine, easeOutSine, easeInOutSine, easeInQuad, easeOutQuad, easeInOutQuad, easeInCubic, easeOutCubic, easeInOutCubic, easeInQuart, easeOutQuart, easeInOutQuart, easeInQuint, easeOutQuint, easeInOutQuint. Any other values will default to linear.
+## Related Pages
+* [Transformation Basics](https://github.com/TemporalFuzz/KAPhy/wiki/Transformation-Basics)
