@@ -57,4 +57,4 @@ var constraintExample = new Physics.CONSTRAINT_TYPE({
 
 Constraints can be updated with `constraintExample.update();`, drawn with `constraintExample.draw()`, or both with `constraintExample.display()`
 
-Constraints and circles can be united into larger, more complex shapes, whether squishy or (mostly) rigid. You'll get the hang of it pretty fast, and even if you don't, just ask me on my [KA Profile](https://khanacademy.org/profile/maxzman14)
+Constraints and circles can be united into larger, more complex shapes, whether squishy or (mostly) rigid. You'll get the hang of it pretty fast, and even if you don't, just ask me on my [KA Profile](https://khanacademy.org/profile/maxzman14) or KAPhy's [Official Discord Server](https://discord.gg/VjVw6ru)
