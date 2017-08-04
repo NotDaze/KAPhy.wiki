@@ -19,7 +19,7 @@ Using this method you can, for example, make a circle move when certain keys are
 
 Pretty simple, right? Each frame, you should update the circle in one of two ways:
 Call `circleExample.update()`. This does nothing but update the circle physically.
-Call `circleExample.display()`. This updates the circle, draws the circle (simply draws an ellipse of appropriate position and dimensions), and calls the `move` prototype if it has one.
+Call `circleExample.display()`. This updates the circle, draws the circle (simply draws an ellipse of appropriate position and dimensions), and calls the `move` method if it has one.
 
 (You can also use `circleExample.draw()` if you only want to draw it)
 
@@ -58,3 +58,6 @@ var constraintExample = new Physics.CONSTRAINT_TYPE({
 Constraints can be updated with `constraintExample.update();`, drawn with `constraintExample.draw()`, or both with `constraintExample.display()`
 
 Constraints and circles can be united into larger, more complex shapes, whether squishy or (mostly) rigid. You'll get the hang of it pretty fast, and even if you don't, just ask me on my [KA Profile](https://khanacademy.org/profile/maxzman14) or KAPhy's [Official Discord Server](https://discord.gg/VjVw6ru)
+
+## Related Pages
+Nothing here yet!
