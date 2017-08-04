@@ -30,3 +30,4 @@ Note: `Draw.get()` (in the image folder), when used with two arguments, returns 
 `Draw.noStroke()` sets the stroke color to transparent black.
 ## Related Pages
 * [Shape Basics](https://github.com/TemporalFuzz/KAPhy/wiki/Shape-Basics)
+* [Image Basics](https://github.com/TemporalFuzz/KAPhy/wiki/Image-Basics)
