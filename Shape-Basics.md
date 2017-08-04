@@ -37,3 +37,4 @@ Add a quadratic-ly curved vertex, with a single control point.
 Add a cubic bezier vertex, with two control points instead of one.
 ## Related Pages
 * [Color Basics](https://github.com/TemporalFuzz/KAPhy/wiki/Color-Basics)
+* [Image Basics](https://github.com/TemporalFuzz/KAPhy/wiki/Image-Basics)
