@@ -9,10 +9,12 @@ var circleExample = new Physics.Circle({
     bcf: n,//Should be BETWEEN zero and one. Determines how much velocity is retained upon collision with a circle or line. Defaults to 0.75
     rad: r,//The radius of the circle, in Canvas Units. Defaults to 15.
     mass: m,//The mass of the circle. Defaults to 1.
-});```
+});
+```
 You can also set a "move" method like this:
 ```javascript
-circleExample.move = function() { ... };```
+circleExample.move = function() { ... };
+```
 Using this method you can, for example, make a circle move when certain keys are pressed.
 
 Pretty simple, right? Each frame, you should update the circle in one of two ways:
@@ -29,7 +31,8 @@ var lineExample = new Physics.Line({
     two: new Vector2(twox, twoy),//Position of second endpoint
     bcf: n,//Bounce coefficient; determines how much velocity is retained after a collision. Defaults to 0.75
     rad: r,//Determines how "thick" the line segment is. Defaults to 4.
-});```
+});
+```
 
 Lines have no update or move properties like circles do. However, you can draw your line with `lineExample.draw()`, which simply draws a line of the appropriate weight and endpoints. (This line's weight is currently slightly inaccurate with certain canvas dimensions).
 
@@ -49,7 +52,8 @@ var constraintExample = new Physics.CONSTRAINT_TYPE({
     two: circleExampleTheSecond,//Second node
     rigidity: r,//How rigid the constraint is. Don't exceed 15 for springy constraints, and 35 for compensated ones.
     length: n,//How long the constraint is. Defaults to the distance between the two nodes.
-});```
+});
+```
 
 Constraints can be updated with `constraintExample.update();`, drawn with `constraintExample.draw()`, or both with `constraintExample.display()`
 
