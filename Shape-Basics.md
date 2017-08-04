@@ -35,3 +35,5 @@ Add a normal vertex to the path.
 Add a quadratic-ly curved vertex, with a single control point.
 ### Draw.bezierVertex(cx1, cy1, cx2, cy2, x, y)
 Add a cubic bezier vertex, with two control points instead of one.
+## Related Pages
+* [Color Basics](https://github.com/TemporalFuzz/KAPhy/wiki/Color-Basics)
