@@ -38,7 +38,7 @@ Lines have no update or move properties like circles do. However, you can draw y
 ## Constraints
 Constraints are also an important part of the physics engine, though not on the level of Circles and Lines. Constraints connect two circles and cause them to have a repulsive and/or attractive effect. Each Constraint has a length, a rigidity, and its nodes (the circles it connects). There are six types of constraints:
 * `Physics.Spring` - Simply applies a springy effect to its nodes, loosely compelling them to the constraint's length distance apart. Setting the rigidity too high (15 is the recommended maximum) will cause a lot of bugs.
-* `Physics.Rod` - Same spring effect as the Spring, but with an added compensation effect for massive rigidity. The recommended rigidity maximum is 35 with rods (and related constraints).
+* `Physics.Rod` - Same spring effect as the Spring, but with an added compensation effect for massive rigidity. The recommended rigidity maximum is 60 with rods (and related constraints).
 * `Physics.Bungee` - Same as spring, but only applies the effect when the nodes are FARTHER than the constraint's length, preventing them from getting far apart (but not close together)
 * `Physics.Cord` - Same as Bungee, but has the Rod's compensation effect.
 * `Physics.Compressor` - Similar to Bungee, but applies the effect when the nodes are CLOSER than the constraint's length, preventing them from getting far apart (but not close together).
@@ -49,7 +49,7 @@ Regardless of type, Constraints all are defined like this:
 var constraintExample = new Physics.CONSTRAINT_TYPE({
     one: circleExample,//First node
     two: circleExampleTheSecond,//Second node
-    rigidity: r,//How rigid the constraint is. Don't exceed 15 for springy constraints, and 35 for compensated ones.
+    rigidity: r,//How rigid the constraint is. Don't exceed 15 for springy constraints, and 60 for compensated ones.
     length: n,//How long the constraint is. Defaults to the distance between the two nodes.
 });
 ```
