@@ -8,3 +8,14 @@ Make sure to hit that watch button if you want to stay updated!
 ## How can I help?
 Well, first of all, you can join my [discord server](https://discord.gg/VjVw6ru).
 We can sort out the specifics here, but feel free to make pull requests in the meantime! I'll review them and see if they should be added.
+## How do I add KAPhy to my webpage?
+1. Add `<script type="text/javascript" src="https://rawgit.com/TemporalFuzz/KAPhy/master/main/init.js"></script>` to the <head> of your webpage.
+2. In a <script> tag, you can call `load(fn)`. `fn` is a function that will be called when KAPhy is done loading. It's advised only to have one of these functions in your JS, and I don't see why it would be necessary.
+3. Within `fn`, add this code: 
+```javascript
+var canvasEl = document.getElementById("CANVAS_ID_HERE");
+Canvas.configure(canvasEl);
+Canvas.resize(400, 400);
+```
+This code tells KAPhy which <canvas> element to use (in case there are multiple). `Canvas.resize()` then resizes the canvas.
+4. Within `fn`, everything in KAPhy will be defined. You can use all of KAPhy's functionality!
