@@ -28,3 +28,5 @@ Note: `Draw.get()` (in the image folder), when used with two arguments, returns 
 `Draw.getStrokeWeight()` returns the current stroke weight as a number.
 ## Draw.noStroke()
 `Draw.noStroke()` sets the stroke color to transparent black.
+## Related Pages
+* [Shape Basics](https://github.com/TemporalFuzz/KAPhy/wiki/Shape-Basics)
