@@ -41,7 +41,7 @@ Constraints are also an important part of the physics engine, though not on the 
 * `Physics.Rod` - Same spring effect as the Spring, but with an added compensation effect for massive rigidity. The recommended rigidity maximum is 60 with rods (and related constraints).
 * `Physics.Bungee` - Same as spring, but only applies the effect when the nodes are FARTHER than the constraint's length, preventing them from getting far apart (but not close together)
 * `Physics.Cord` - Same as Bungee, but has the Rod's compensation effect.
-* `Physics.Compressor` - Similar to Bungee, but applies the effect when the nodes are CLOSER than the constraint's length, preventing them from getting far apart (but not close together).
+* `Physics.Compressor` - Similar to Bungee, but applies the effect when the nodes are CLOSER than the constraint's length, preventing them from getting close together (but not far apart).
 * `Physics.Extender` - Same as Compressor, but has the Rod's compensation effect.
 
 Regardless of type, Constraints all are defined like this:
