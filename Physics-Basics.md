@@ -1,4 +1,4 @@
-KAPhy's Physics are designed to be easy to use, but that can only go so far a physics engine like this one. I'll try to improve the system in the future, but here are some of the basics:
+KAPhy's Physics are designed to be easy to use, but that can only go so far in a physics engine like this one. I'll try to improve the system in the future, but here are some of the basics:
 ## Circles
 Circles are one of the two most fundamental parts of the physics engine (the other being Lines). Here's how you can create one in your program:
 ```javascript
