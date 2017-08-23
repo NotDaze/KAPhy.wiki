@@ -2,7 +2,7 @@ KAPhy's Physics are designed to be easy to use, but that can only go so far in a
 ## Circles
 Circles are one of the two most fundamental parts of the physics engine (the other being Lines). Here's how you can create one in your program:
 ```javascript
-var circleExample = new Physics.Circle({
+var circleExample = new KAPhy.Physics.Circle({
     pos: new Vector2(x, y),//This defines the position of the circle (in Canvas Units). ALWAYS include a position.
     vel: new Vector2(vx, vy),//This is the velocity (in Canvas Units). If unspecified, defaults to (0, 0)
     bcf: n,//Should be BETWEEN zero and one. Determines how much velocity is retained upon collision with a circle or line. Defaults to 0.75
@@ -25,7 +25,7 @@ Call `circleExample.display()`. This updates the circle, draws the circle (simpl
 ## Lines
 Lines are the second major object. These are static (they can't move) line segments, and circles can bounce off of them. You can define a line like this:
 ```javascript
-var lineExample = new Physics.Line({
+var lineExample = new KAPhy.Physics.Line({
     one: new Vector2(onex, oney),//Position of first endpoint
     two: new Vector2(twox, twoy),//Position of second endpoint
     bcf: n,//Bounce coefficient; determines how much velocity is retained after a collision. Defaults to 0.75
@@ -37,16 +37,16 @@ Lines have no update or move properties like circles do. However, you can draw y
 
 ## Constraints
 Constraints are also an important part of the physics engine, though not on the level of Circles and Lines. Constraints connect two circles and cause them to have a repulsive and/or attractive effect. Each Constraint has a length, a rigidity, and its nodes (the circles it connects). There are six types of constraints:
-* `Physics.Spring` - Simply applies a springy effect to its nodes, loosely compelling them to the constraint's length distance apart. Setting the rigidity too high (15 is the recommended maximum) will cause a lot of bugs.
-* `Physics.Rod` - Same spring effect as the Spring, but with an added compensation effect for massive rigidity. The recommended rigidity maximum is 60 with rods (and related constraints).
-* `Physics.Bungee` - Same as spring, but only applies the effect when the nodes are FARTHER than the constraint's length, preventing them from getting far apart (but not close together)
-* `Physics.Cord` - Same as Bungee, but has the Rod's compensation effect.
-* `Physics.Compressor` - Similar to Bungee, but applies the effect when the nodes are CLOSER than the constraint's length, preventing them from getting close together (but not far apart).
-* `Physics.Extender` - Same as Compressor, but has the Rod's compensation effect.
+* `KAPhy.Physics.Spring` - Simply applies a springy effect to its nodes, loosely compelling them to the constraint's length distance apart. Setting the rigidity too high (15 is the recommended maximum) will cause a lot of bugs.
+* `KAPhy.Physics.Rod` - Same spring effect as the Spring, but with an added compensation effect for massive rigidity. The recommended rigidity maximum is 60 with rods (and related constraints).
+* `KAPhy.Physics.Bungee` - Same as spring, but only applies the effect when the nodes are FARTHER than the constraint's length, preventing them from getting far apart (but not close together)
+* `KAPhy.Physics.Cord` - Same as Bungee, but has the Rod's compensation effect.
+* `KAPhy.Physics.Compressor` - Similar to Bungee, but applies the effect when the nodes are CLOSER than the constraint's length, preventing them from getting close together (but not far apart).
+* `KAPhy.Physics.Extender` - Same as Compressor, but has the Rod's compensation effect.
 
 Regardless of type, Constraints all are defined like this:
 ```javascript
-var constraintExample = new Physics.CONSTRAINT_TYPE({
+var constraintExample = new KAPhy.Physics.CONSTRAINT_TYPE({
     one: circleExample,//First node
     two: circleExampleTheSecond,//Second node
     rigidity: r,//How rigid the constraint is. Don't exceed 15 for springy constraints, and 60 for compensated ones.
