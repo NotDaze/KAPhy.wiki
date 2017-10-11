@@ -33,7 +33,7 @@ var lineExample = new KAPhy.Physics.Line({
 });
 ```
 
-Lines have no update or move properties like circles do. However, you can draw your line with `lineExample.draw()`, which simply draws a line of the appropriate weight and endpoints. (This line's weight is currently slightly inaccurate with certain canvas dimensions).
+Lines have no update or move properties like circles do. However, you can draw your line with `lineExample.draw()`, which simply draws a line of the appropriate weight and endpoints. 
 
 ## Constraints
 Constraints are also an important part of the physics engine, though not on the level of Circles and Lines. Constraints connect two circles and cause them to have a repulsive and/or attractive effect. Each Constraint has a length, a rigidity, and its nodes (the circles it connects). There are six types of constraints:
@@ -46,7 +46,7 @@ Constraints are also an important part of the physics engine, though not on the 
 
 Regardless of type, Constraints all are defined like this:
 ```javascript
-var constraintExample = new KAPhy.Physics.CONSTRAINT_TYPE({
+var constraintExample = new KAPhy.Physics.CONSTRAINT_TYPE({//Rod, Compressor, any of the above (do NOT use `Constraint`)
     one: circleExample,//First node
     two: circleExampleTheSecond,//Second node
     rigidity: r,//How rigid the constraint is. Don't exceed 15 for springy constraints, and 60 for compensated ones.
